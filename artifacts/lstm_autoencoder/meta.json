@@ -1,0 +1,5 @@
+{
+  "model_type": "LSTM_AE",
+  "lookback": 20,
+  "hidden": 64
+}

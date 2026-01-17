@@ -1,0 +1,6 @@
+{
+  "model_type": "ANN_MLP",
+  "lookback": 20,
+  "input_dim": 1,
+  "hidden": 512
+}

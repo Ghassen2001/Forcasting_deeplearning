@@ -1,0 +1,7 @@
+{
+  "model_type": "LSTM_GAN",
+  "lookback": 20,
+  "hidden": 64,
+  "z_dim": 8,
+  "n_samples_default": 50
+}

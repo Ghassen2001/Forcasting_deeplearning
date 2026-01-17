@@ -1,0 +1,8 @@
+{
+  "model_type": "ARIMA",
+  "order": [
+    1,
+    0,
+    1
+  ]
+}
